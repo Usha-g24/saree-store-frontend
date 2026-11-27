@@ -1,0 +1,30 @@
+/* My account page */
+
+.account-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
+  gap: 28px;
+  align-items: start;
+}
+.account-panel { padding: 26px; background: #fffefa; border: 1px solid #e8e0d6; }
+.account-panel h2 { margin-bottom: 16px; font-size: 22px; }
+.account-panel form { display: flex; flex-direction: column; gap: 6px; }
+.account-panel label { margin-top: 8px; color: #51483f; font-size: 12px; font-weight: 600; }
+.account-panel input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d9cdbf;
+  background: #ffffff;
+  color: #51483f;
+}
+.account-panel form .btn { align-self: flex-start; margin-top: 14px; }
+.logout-button { margin-top: 22px; }
+.account-empty { padding: 26px 10px; text-align: center; color: #6b6259; }
+.account-orders { display: flex; flex-direction: column; gap: 14px; }
+.account-order { padding: 16px; background: #ffffff; border: 1px solid #e8e0d6; }
+.account-order-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+.account-order-top > div { display: flex; flex-direction: column; gap: 2px; color: #6b6259; font-size: 12px; }
+.account-order-top strong { color: #51483f; font-size: 14px; }
+.account-order details { margin-top: 12px; padding-top: 10px; border-top: 1px solid #f0e8de; font-size: 13px; }
+.account-order summary { cursor: pointer; color: #52614d; font-weight: 600; }
+.account-order details p { margin: 8px 0 0; }

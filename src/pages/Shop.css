@@ -1,0 +1,101 @@
+/* Shop page */
+
+.advanced-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  max-width: 680px;
+  margin: 0 auto 22px;
+  padding: 0 14px;
+  background: #fffefa;
+  border: 1px solid #e8e0d6;
+  color: #65745e;
+}
+.advanced-search:focus-within { border-color: #65745e; box-shadow: 0 0 0 1px #65745e; }
+.advanced-search input {
+  flex: 1;
+  min-width: 0;
+  padding: 14px 0;
+  border: 0;
+  background: transparent;
+  color: #51483f;
+}
+.advanced-search input:focus { outline: none; }
+.advanced-search button {
+  display: grid;
+  place-items: center;
+  padding: 6px;
+  border: 0;
+  background: transparent;
+  color: #6b6259;
+}
+
+.shop-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+.shop-toolbar .filter-toggle { display: none; }
+.shop-toolbar select { margin-left: auto; min-height: 44px; }
+
+.filter-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+}
+.filter-title h3 { margin: 0; font-size: 20px; }
+.filter-title button {
+  padding: 4px;
+  border: 0;
+  background: transparent;
+  color: #52614d;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: underline;
+}
+.filter-sidebar h4 {
+  margin: 0 0 10px;
+  font-size: 11px;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+  color: #62564e;
+}
+.filter-sidebar > button:not(.btn) {
+  display: block;
+  width: 100%;
+  padding: 8px 10px;
+  border: 0;
+  background: transparent;
+  text-align: left;
+  color: #51483f;
+  font-size: 13px;
+}
+.filter-sidebar > button:not(.btn):hover { background: #f1e8e1; }
+.filter-sidebar > button.filter-active,
+.filter-sidebar > button.filter-active:hover {
+  background: #65745e;
+  color: #ffffff;
+  font-weight: 600;
+}
+.filter-divider { height: 1px; margin: 18px 0; background: #e8e0d6; }
+.filter-sidebar select,
+.price-filter input {
+  width: 100%;
+  min-height: 42px;
+  padding: 9px 10px;
+  border: 1px solid #d9cdbf;
+  background: #ffffff;
+  color: #51483f;
+}
+.price-filter { display: grid; gap: 10px; margin-bottom: 18px; }
+.results-count { margin-bottom: 16px; color: #6b6259; font-size: 13px; }
+
+@media (min-width: 761px) {
+  .shop-layout .filter-sidebar { position: sticky; top: 16px; }
+}
+@media (max-width: 760px) {
+  .shop-toolbar .filter-toggle { display: inline-flex; }
+}

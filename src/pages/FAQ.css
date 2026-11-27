@@ -1,0 +1,21 @@
+/* FAQ page */
+
+.faq-list { display: flex; flex-direction: column; gap: 10px; max-width: 780px; margin: 0 auto; }
+.faq-item { background: #fffefa; border: 1px solid #e8e0d6; }
+.faq-item button {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+  padding: 18px 20px;
+  border: 0;
+  background: transparent;
+  text-align: left;
+  color: #51483f;
+  font-size: 14px;
+  font-weight: 600;
+}
+.faq-item button:hover { background: #f7f1ea; }
+.faq-item button span:last-child { font-size: 20px; line-height: 1; color: #52614d; }
+.faq-item p { margin: 0; padding: 0 20px 18px; line-height: 1.8; color: #51483f; }

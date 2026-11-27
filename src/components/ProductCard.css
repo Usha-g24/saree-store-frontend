@@ -1,0 +1,89 @@
+/* Product card: used on Home, Shop and Wishlist (through ProductGrid) */
+
+.product-grid .product-card {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #e8e0d6;
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+.product-grid .product-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 26px rgba(81, 72, 63, 0.1);
+}
+
+.product-card .product-image-placeholder {
+  aspect-ratio: 3 / 3.5;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  background: linear-gradient(160deg, #efe4db, #e5d7ca);
+  color: #6b6259;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+.product-card .image-placeholder-icon {
+  font-family: var(--serif);
+  font-size: 50px;
+  line-height: 1;
+  color: #9a8461;
+}
+.product-card .product-tag {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  padding: 4px 10px;
+  background: #fffefa;
+  border: 1px solid #d6bd96;
+  color: #51483f;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.product-card .product-info {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.product-info .product-name {
+  display: block;
+  margin-top: 6px;
+  font-size: 17px;
+  line-height: 1.35;
+}
+.product-info .product-name:hover { color: #65745e; }
+.product-info .product-prices {
+  flex-wrap: wrap;
+  margin: auto 0 14px;
+  padding-top: 10px;
+}
+.product-prices strong { font-size: 16px; color: #51483f; }
+.product-prices del { color: #6b6259; font-size: 12px; }
+
+.product-info .add-cart-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 42px;
+  font-weight: 600;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+.product-info .add-cart-button:hover,
+.product-info .add-cart-button.added {
+  background: #65745e;
+  border-color: #65745e;
+  color: #ffffff;
+}
+
+.empty-state {
+  padding: 50px 20px;
+  text-align: center;
+  color: #6b6259;
+  background: #fffefa;
+  border: 1px dashed #d9cdbf;
+}
+.empty-state a { color: #65745e; font-weight: 600; }

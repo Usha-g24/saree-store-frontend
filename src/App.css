@@ -1,0 +1,41 @@
+/* Product card wishlist button */
+.product-image-placeholder {
+  position: relative;
+}
+
+.wishlist-button {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #e5d9cb;
+  border-radius: 50%;
+  background: #fffefa;
+  color: #65745e;
+  cursor: pointer;
+  padding: 0;
+  box-shadow: 0 2px 8px rgba(60, 48, 38, 0.08);
+  transition: all 0.2s ease;
+}
+
+.wishlist-button:hover {
+  background: #65745e;
+  color: #ffffff;
+  border-color: #65745e;
+  transform: scale(1.06);
+}
+
+.wishlist-button.active {
+  background: #65745e;
+  color: #ffffff;
+  border-color: #65745e;
+}
+
+.wishlist-button svg {
+  width: 19px;
+  height: 19px;
+}

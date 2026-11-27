@@ -1,0 +1,18 @@
+/* Contact page */
+
+.contact-layout {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 40px;
+  align-items: start;
+}
+.contact-info h2 { margin-bottom: 12px; font-size: 28px; }
+.contact-info p { line-height: 1.8; color: #51483f; }
+.contact-detail { display: flex; flex-direction: column; gap: 2px; padding: 16px 0; border-top: 1px solid #e8e0d6; }
+.contact-detail strong { color: #51483f; }
+.contact-detail span { color: #6b6259; font-size: 13px; }
+.contact-help { margin-top: 6px; padding-top: 18px; border-top: 1px solid #e8e0d6; }
+.contact-help h3 { margin-bottom: 10px; font-size: 18px; }
+.contact-help ul { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 0; padding: 0; list-style: none; }
+.contact-help a { color: #52614d; font-size: 13px; font-weight: 600; }
+.contact-help a:hover { text-decoration: underline; }

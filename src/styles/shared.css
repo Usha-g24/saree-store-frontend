@@ -1,0 +1,78 @@
+/* Shared page styles: used by more than one page (Cart, Checkout, Product Details, Register, Product Card). */
+
+.product-category {
+  color: #65745e;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+}
+
+.quantity-control {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid #d9cdbf;
+  background: #fffefa;
+}
+.quantity-control button {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border: 0;
+  background: transparent;
+  color: #51483f;
+}
+.quantity-control button:hover { background: #f1e8e1; }
+.quantity-control span {
+  min-width: 44px;
+  text-align: center;
+  font-weight: 600;
+  color: #51483f;
+}
+
+.order-summary {
+  height: fit-content;
+  padding: 24px;
+  background: #fffefa;
+  border: 1px solid #e8e0d6;
+}
+.order-summary h2 { margin-bottom: 14px; font-size: 22px; }
+.order-summary > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 9px 0;
+  color: #51483f;
+  font-size: 13px;
+}
+.order-summary .summary-total {
+  margin-top: 8px;
+  padding-top: 14px;
+  border-top: 1px solid #e8e0d6;
+  font-size: 15px;
+}
+.order-summary .summary-total strong { font-size: 20px; }
+.summary-note {
+  margin: 14px 0 18px;
+  color: #6b6259;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.form-error {
+  margin: 6px 0;
+  padding: 10px 12px;
+  background: #f8e9e6;
+  border: 1px solid #d9a79d;
+  color: #8a2f22;
+  font-size: 13px;
+}
+.demo-note {
+  margin: 14px 0 0;
+  padding: 10px 12px;
+  background: #f3ece4;
+  color: #5f564d;
+  font-size: 12px;
+  line-height: 1.7;
+}
