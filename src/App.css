@@ -39,3 +39,254 @@
   width: 19px;
   height: 19px;
 }
+
+
+/* =====================================
+   SAREE STORE - BRIGHT COLOUR THEME
+   Colours only - preserve existing layout
+===================================== */
+
+:root {
+  --primary: #087F8C;
+  --primary-dark: #05636D;
+  --accent: #F26B5B;
+  --highlight: #F4C95D;
+  --page-bg: #FFF8EF;
+  --card-bg: #FFFFFF;
+  --main-text: #263746;
+  --muted-text: #64727B;
+  --border-color: #E8D9C9;
+}
+
+/* Main backgrounds and text */
+body {
+  background: #FFF8EF;
+  color: #263746;
+}
+
+h1, h2, h3, h4, h5 {
+  color: #263746;
+}
+
+p {
+  color: #52616B;
+}
+
+/* Navbar */
+.site-header,
+.navbar {
+  background: #FFFFFF;
+}
+
+.site-header {
+  border-bottom-color: #F4C95D;
+}
+
+.announcement {
+  background: #087F8C;
+  color: #FFFFFF;
+  border-color: #F4C95D;
+}
+
+.brand,
+.brand strong {
+  color: #087F8C;
+}
+
+.brand-mark {
+  color: #F26B5B;
+  border-color: #F4C95D;
+}
+
+.brand small {
+  color: #64727B;
+}
+
+.nav-links a {
+  color: #263746;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #F26B5B;
+}
+
+.nav-actions .icon-button,
+.navbar .icon-button {
+  color: #087F8C;
+}
+
+.count-link span {
+  background: #F26B5B;
+  color: #FFFFFF;
+}
+
+/* Search */
+.search-bar {
+  background: #FFFFFF;
+}
+
+.search-bar input,
+.advanced-search {
+  background: #FFFFFF;
+  border-color: #E8D9C9;
+  color: #263746;
+}
+
+.search-bar input::placeholder,
+.advanced-search input::placeholder {
+  color: #87939A;
+}
+
+/* Buttons */
+.btn-dark,
+.login-submit,
+.search-bar .btn {
+  background: #087F8C;
+  color: #FFFFFF;
+  border-color: #087F8C;
+}
+
+.btn-dark:hover,
+.login-submit:hover,
+.search-bar .btn:hover {
+  background: #05636D;
+}
+
+.btn-outline {
+  color: #087F8C;
+  border-color: #087F8C;
+}
+
+/* Product cards */
+.product-card {
+  background: #FFFFFF;
+}
+
+.product-info {
+  background: #FFFFFF;
+}
+
+.product-name {
+  color: #263746;
+}
+
+.product-category {
+  color: #087F8C;
+}
+
+.product-prices strong {
+  color: #263746;
+}
+
+.product-prices del {
+  color: #87939A;
+}
+
+.product-image-placeholder {
+  background: #FCE9DF;
+  color: #087F8C;
+}
+
+.product-tag {
+  background: #F4C95D;
+  color: #263746;
+}
+
+/* Wishlist */
+.wishlist-button {
+  background: #FFFFFF;
+  color: #F26B5B;
+  border-color: #F4C95D;
+}
+
+.wishlist-button:hover,
+.wishlist-button.active {
+  background: #F26B5B;
+  color: #FFFFFF;
+  border-color: #F26B5B;
+}
+
+/* Add to cart */
+.add-cart-button {
+  background: #FFFFFF;
+  color: #087F8C;
+  border-color: #E8D9C9;
+}
+
+.add-cart-button:hover {
+  background: #087F8C;
+  color: #FFFFFF;
+}
+
+/* Filters */
+.filter-sidebar,
+.filter-sidebar select,
+.price-filter input {
+  background: #FFFFFF;
+  color: #263746;
+  border-color: #E8D9C9;
+}
+
+.filter-sidebar > button.filter-active {
+  background: #DDF3F1;
+  color: #05636D;
+}
+
+/* Login and account cards */
+.login-card,
+.auth-card,
+.account-panel,
+.checkout-form {
+  background: #FFFFFF;
+  border-color: #E8D9C9;
+}
+
+.login-heading h1,
+.auth-card h1 {
+  color: #087F8C;
+}
+
+.login-input-wrap,
+.auth-card input,
+.account-panel input,
+.checkout-form input {
+  background: #FFFFFF;
+  color: #263746;
+  border-color: #E8D9C9;
+}
+
+/* Footer */
+.footer {
+  background: #E7F3F1;
+}
+
+.footer-grid h4 {
+  color: #087F8C;
+}
+
+.footer-grid a,
+.footer-grid p {
+  color: #52616B;
+}
+
+.footer-bottom {
+  color: #52616B;
+}
+
+/* Links and highlights */
+a:hover {
+  color: #F26B5B;
+}
+
+.eyebrow {
+  color: #087F8C;
+}
+
+.success-order-card {
+  background: #DDF3F1;
+}
+
+.success-order-card strong {
+  color: #05636D;
+}
